@@ -1,10 +1,8 @@
-Welcome to the CJGE wiki!
+<h1>Welcome to the CJGE wiki!</h1>
 
-As you have probably read within the description, simplicity is at the heart of this project.
-Every addition and modification should be met with the questions: "Is it necessary?" and 
-"Is it efficient?". Second to that mentality, this should remain as one single class, with
-all native imports. I can not stress that enough, anything otherwise will not be added to
-the master fork. That does not mean that the class can't be used for multi-class projects;
-It just means that the abstract class "GameEngine" should have no other class interactions
-then besides those within Java's native libraries. It is meant to be extended from, nothing
-more.
+<p>&emsp;Have you ever wanted to write a simple game in Java, but struggled with library imports and over complexity?<br/>
+&emsp;That was one of my main struggles when I was getting in to game development for the first time. I could never get<br/>
+&emsp;the libraries to install properly. Out of spite once, I almost switch fully to python just because of `pip`<br/>
+&emsp;and how easy it was to use. But I finally managed, and now I hope to help solve this problem at least localized<br/>
+&emsp;to simple 2D Java game development for people just starting and wanting to jump right in.<br/><br/><br/>
+&emsp;Have fun, and good luck!</p>
